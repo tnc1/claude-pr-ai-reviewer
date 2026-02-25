@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/tuncay.akbas/_My Portfolio/claude-pr-ai-reviewer\" && python reviewer.py --owner tnc1 --repo claude-pr-ai-reviewer --pr 1)",
+      "Bash(curl -s \"https://api.github.com/repos/tnc1/claude-pr-ai-reviewer/pulls?state=all\" | python3 -c \"import json,sys; prs=json.load\\(sys.stdin\\); [print\\(f'PR #{p[\\\\\"number\\\\\"]}: {p[\\\\\"title\\\\\"]} [{p[\\\\\"state\\\\\"]}]'\\) for p in prs] or print\\('No PRs found'\\)\")",
+      "Bash(cd \"/Users/tuncay.akbas/_My Portfolio/claude-pr-ai-reviewer\" && git init && git remote add origin https://github.com/tnc1/claude-pr-ai-reviewer.git)",
+      "Bash(cd \"/Users/tuncay.akbas/_My Portfolio/claude-pr-ai-reviewer\" && git add . && git status)"
+    ]
+  }
+}
